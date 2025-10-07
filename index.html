@@ -3,103 +3,168 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="reset.css" />
     <title>Cv Simon Lionello</title>
+    <style>
+      body {
+        padding: 0 1.5rem;
+      }
+
+      .datos,
+      .shouldBeHorizontal {
+        display: flex;
+      }
+
+      .shouldBeHorizontal {
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 100;
+        width: 65%;
+        color: #9fc87e;
+      }
+
+      .datos {
+        justify-content: space-around;
+      }
+
+      section {
+        padding: 1rem 0 0 0;
+      }
+
+      header {
+        padding: 1rem 0;
+      }
+
+      header,
+      h3 {
+        color: #075b5e;
+        border-bottom: solid 1px #ff3f33;
+      }
+
+      article {
+        padding: 1rem 0 0;
+      }
+
+      article > ul {
+        padding: 0 2rem;
+        list-style: disc;
+      }
+    </style>
   </head>
   <body>
     <header>
       <h1>Simon Antonio Lionello Mota</h1>
-      <ul>
+      <ul class="datos">
         <li>Malaga, España</li>
+        <li>+34 644 39 14 54</li>
+        <li>sliomot0506@gmail.com</li>
         <li>
           <a href="https://github.com/sliomota/">Github</a>
         </li>
         <li><a href="https://linkedin.com/in/sliomota/">Linkedin</a></li>
-        <li>+34 644 39 14 54</li>
-        <li>sliomot0506@gmail.com</li>
       </ul>
     </header>
     <main>
-      <article>
-        <p>
-          <i>
-            Soy <strong>Simon Lionello</strong>, me gusta la
-            <strong>tecnología</strong>. Soy
-            <strong>desarrollador web</strong> y se me da muy bien
-            <strong>PHP</strong> y <strong>Laravel</strong>. Prefiero el
-            <strong>backend</strong> al <strong>frontend</strong>, pero no le
-            tengo miedo a ninguno.
-          </i>
-        </p>
-      </article>
+      <section>
+        <article>
+          <p>
+            <i>
+              Soy <strong>Simon Lionello</strong>, me gusta la
+              <strong>tecnología</strong>. Soy
+              <strong>desarrollador web</strong> y se me da muy bien
+              <strong>PHP</strong> y <strong>Laravel</strong>. Prefiero el
+              <strong>backend</strong> al <strong>frontend</strong>, pero no le
+              tengo miedo a ninguno.
+            </i>
+          </p>
+        </article>
+      </section>
       <section>
         <h3>EXPERIENCIA PROFECIONAL</h3>
         <article>
           <div>
             <div>
               <h4>Desarrollador Full Stack</h4>
-              <p>Logic Sistemas</p>
             </div>
-            <div>
-              <h4>Malaga, España</h4>
+            <div class="shouldBeHorizontal">
+              <p>Logic Sistemas</p>
               <p>2025</p>
             </div>
           </div>
           <ul>
             <li>
-              Desarrollamos una web para una tienda de mazcotas, utilizando
-              laravel como back y vue como front, utilizando mvc.
+              Diseñé y desarrollé una tienda online de mascotas con arquitectura
+              desacoplada: backend en Laravel (API REST con Sanctum) y frontend
+              en Vue.js, siguiendo el patrón MVC.
+            </li>
+            <li>
+              Implementé modelos y flujos clave: usuarios, mascotas registradas
+              por usuario, catálogo de productos con categorías, carrito y
+              pedidos, citas para servicios (peluquería/veterinaria) y blog
+              informativo.
             </li>
           </ul>
         </article>
       </section>
       <section>
-        <h3>Educacion</h3>
+        <h3>EDUCACION</h3>
         <article>
           <div>
             <div>
               <h4>Grado superior de desarrollo web</h4>
-              <p>IES Gerald Brenan</p>
             </div>
-            <div>
-              <h4>Malaga, España</h4>
+            <div class="shouldBeHorizontal">
+              <p>IES Gerald Brenan</p>
               <p>2025</p>
             </div>
+            <p>
+              <strong>Conocimientos:</strong> C++,HTML, CSS, JavaScript, php,
+              Laravel.
+            </p>
           </div>
         </article>
       </section>
       <section>
+        <h3>EDUCACION COMPLEMENTARIA</h3>
         <article>
-          <h3>Educacion Complementaria</h3>
           <div>
-            <div>
-              <h4>Curso Java FullStack - 336h</h4>
+            <h4>Curso Java FullStack - 336h</h4>
+            <div class="shouldBeHorizontal">
               <p>Fundacion Esplai</p>
+              <p>2025</p>
             </div>
-            <div><p>2025</p></div>
           </div>
           <p><strong>Conocimientos:</strong> Java, SpringBoot, React.</p>
         </article>
       </section>
       <section>
-        <h3>Tecnologías</h3>
+        <h3>TECNOLOGIAS</h3>
         <article>
           <ul>
             <li>
-              html, css, tailwind, boostrap, php, javaScript, node, Java,
-              SpringBoot, laravel, vue, react, Mysql, mongoDB, ORM, git, github.
+              <b>Lenguajes de programación:</b> C++, Java, JavaScript, PHP.
             </li>
+            <li><b>Frameworks:</b> Spring Boot, Vue, React, Laravel.</li>
+            <li>
+              <b>Arquitecturas:</b> Microservicios, Hexagonal, MVC, API RESTful.
+            </li>
+            <li><b>Estilos y UI:</b> CSS, SCSS, Bootstrap, Tailwind CSS.</li>
+            <li><b>Herramientas:</b> Git, GitHub, Docker, LLMs.</li>
           </ul>
         </article>
       </section>
       <section>
-        <h3>Skills Adicionales</h3>
+        <h3>HABILIDADES ADICIONALES</h3>
         <article>
           <ul>
             <li>
-              habiliadades sociales para el trabajo, como manejo de el estres,
-              trabajo en equipo, actitud positiva.
+              <b>Habilidades Interpersonales</b>: manejo del estrés; trabajo en
+              equipo; actitud positiva; aprendizaje autodidacta.
             </li>
-            <li>Español nativo, ingles B2 - equivalente</li>
+            <li>
+              <b>Idiomas</b>: Español (nativo); Inglés (B2; sin certificación
+              formal); Italiano (A1-A2).
+            </li>
           </ul>
         </article>
       </section>
